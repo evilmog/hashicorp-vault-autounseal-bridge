@@ -2,6 +2,13 @@
 
 Dev-only HashiCorp Vault Transit-compatible bridge for local auto-unseal testing.
 
+# DO NOT USE IN OR NEAR REAL DATA
+DO NOT USE
+DO NOT USE
+DO NOT USE
+
+THIS IS A DEVELOPMENT TOOL, THIS IS 100% UNSAFE, DO NOT USE UNDER ANY CIRCUMSTANCES NEAR ANYTHING RESMBLING REAL OR SENSITIVE DATA
+
 ## What this build does
 
 - Exposes Vault-compatible Transit `encrypt` and `decrypt` endpoints.
