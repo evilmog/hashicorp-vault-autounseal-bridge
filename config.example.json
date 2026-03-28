@@ -1,0 +1,9 @@
+{
+  "listen_addr": "127.0.0.1:18080",
+  "persist_path": "./bridge-state.json",
+  "admin_token": "replace-this-with-a-random-secret",
+  "auto_flush": true,
+  "flush_on_shutdown": true,
+  "log_requests": true,
+  "pretty_json": true
+}
