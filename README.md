@@ -3,11 +3,12 @@
 Dev-only HashiCorp Vault Transit-compatible bridge for local auto-unseal testing.
 
 # DO NOT USE IN OR NEAR REAL DATA
-DO NOT USE
-DO NOT USE
+
 DO NOT USE
 
-THIS IS A DEVELOPMENT TOOL, THIS IS 100% UNSAFE, DO NOT USE UNDER ANY CIRCUMSTANCES NEAR ANYTHING RESMBLING REAL OR SENSITIVE DATA
+# Warnings
+
+This is intentionally unsafe and stores raw key material in plaintext JSON for disposable local testing only. Never use it for any shared, persistent, or production environment.
 
 ## What this build does
 
